@@ -1,0 +1,31 @@
+{
+	"name": "ai-with-me/ai-with-me-store-posts",
+	"description": "AI With Me Store Posts: an add-on that keeps AI With Me's records as private posts instead of in its own tables.",
+	"type": "wordpress-plugin",
+	"license": "GPL-2.0-or-later",
+	"require": {
+		"php": ">=8.1"
+	},
+	"require-dev": {
+		"phpunit/phpunit": "^9.6",
+		"yoast/phpunit-polyfills": "^2",
+		"wp-coding-standards/wpcs": "^3"
+	},
+	"autoload": {
+		"psr-4": {
+			"AIWithMeStorePosts\\": "src/"
+		}
+	},
+	"scripts": {
+		"test": "wp-env run tests-cli --env-cwd=wp-content/plugins/ai-with-me-store-posts vendor/bin/phpunit",
+		"cs": "phpcs"
+	},
+	"config": {
+		"platform": {
+			"php": "8.1"
+		},
+		"allow-plugins": {
+			"dealerdirect/phpcodesniffer-composer-installer": true
+		}
+	}
+}
