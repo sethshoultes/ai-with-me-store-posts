@@ -1,0 +1,36 @@
+/* AI With Me Store Posts: its one admin page, in AI With Me's look. The colours and sizes are the
+   ones core's own page uses: a #F5F5F7 ground, white cards with 20px corners, #515154 helper text. Everything is
+   scoped to .aiwm-sp, this page's own markup. */
+#wpwrap:has(.aiwm-sp) { background: #F5F5F7; }
+.aiwm-sp, .aiwm-sp button {
+	font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+.aiwm-sp { color: #1D1D1F; max-width: 880px; margin: 0; padding: 36px 28px 56px; display: flex; flex-direction: column; gap: 20px; box-sizing: border-box; font-size: 15px; line-height: 1.5; }
+.aiwm-sp h1, .aiwm-sp h2, .aiwm-sp p { margin: 0; padding: 0; color: inherit; }
+.aiwm-sp a { color: #0066CC; }
+.aiwm-sp a:hover { color: #004C99; }
+.aiwm-sp .wp-header-end { display: none; }
+.aiwm-sp-muted { color: #515154; }
+
+.aiwm-sp-head { display: flex; flex-direction: column; gap: 8px; margin-bottom: 12px; }
+.aiwm-sp-head h1 { font-size: 34px; line-height: 1.15; font-weight: 700; letter-spacing: -0.02em; }
+.aiwm-sp-head p { font-size: 17px; color: #515154; }
+.aiwm-sp-back { font-size: 14px; text-decoration: none; align-self: flex-start; display: inline-flex; align-items: center; min-height: 32px; }
+.aiwm-sp-back::before { content: "\2039"; font-size: 20px; line-height: 1; margin-right: 6px; }
+
+.aiwm-sp-card { background: #FFFFFF; border-radius: 20px; padding: 28px 32px; display: flex; flex-direction: column; gap: 12px; box-sizing: border-box; }
+.aiwm-sp-card h2 { font-size: 20px; font-weight: 600; line-height: 1.3; }
+.aiwm-sp-card form { margin: 6px 0 0; }
+
+.aiwm-sp-note { background: #FFFFFF; border-radius: 14px; padding: 14px 20px; border-left: 4px solid #0071E3; }
+.aiwm-sp-warn { border-left-color: #BF4800; }
+
+.aiwm-sp-soft-button { min-height: 44px; padding: 0 20px; border: 0; border-radius: 12px; background: #F5F5F7; color: #0066CC; font-size: 15px; font-weight: 500; cursor: pointer; }
+.aiwm-sp-soft-button:hover { background: #E8E8ED; }
+.aiwm-sp button:focus-visible, .aiwm-sp a:focus-visible { outline: 2px solid #0071E3; outline-offset: 2px; }
+
+@media (max-width: 782px) {
+	.aiwm-sp { padding: 24px 16px 40px; gap: 16px; }
+	.aiwm-sp-head h1 { font-size: 28px; }
+	.aiwm-sp-card { padding: 22px 20px; }
+}

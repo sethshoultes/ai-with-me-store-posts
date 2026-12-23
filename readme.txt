@@ -2,10 +2,10 @@
 Contributors: sethshoultes
 Tags: ai, storage, notes, mcp, assistant
 Requires at least: 6.9
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.1
 Requires Plugins: ai-with-me
-Stable tag: 0.1.0
+Stable tag: 0.1.2
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -48,6 +48,14 @@ Not yet. It refuses to activate on a multisite network, as AI With Me does.
 **Update checks.** Updates come through AI With Me's own update check: about twice a day it asks ai-with-me.com for this plugin's newest version, and it downloads a new version from there when you update. Like any web request, this shows your server's IP address. Nothing else is sent.
 
 == Changelog ==
+
+= 0.1.2 =
+* The plugin names its author, Seth Shoultes, so WordPress's Plugins screen shows who made it.
+* Code comments tidied.
+
+= 0.1.1 =
+* AI note storage sits under the AI With Me menu when AI With Me has one, and the page has AI With Me's look.
+* The page says what it is: "Where each feature keeps its notes: as private posts, or in the site's own tables. A feature can switch only while it holds no notes."
 
 = 0.1.0 =
 * First release. Keep AI With Me's records as private posts, and choose where each feature keeps them.
